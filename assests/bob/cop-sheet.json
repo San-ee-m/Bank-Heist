@@ -1,0 +1,534 @@
+{
+  "format": "toolsorcerer-character-sheet",
+  "formatVersion": 1,
+  "generator": "ToolSorcerer Character Sprite Sheet Creator",
+  "documentation": "Rows are animations (right-facing first; a left-facing mirror row follows when included). Every frame is frameWidth × frameHeight with the same fixed scale and the same pivot (frame centre on the ground line), whatever the traits. Coordinates are pixels from the top-left of the image. frameDuration is in milliseconds.",
+  "image": {
+    "file": "cop-sheet.png",
+    "width": 1042,
+    "height": 1172
+  },
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "padding": 2,
+  "columns": 8,
+  "rows": 9,
+  "pivot": {
+    "x": 64,
+    "y": 124,
+    "normalizedX": 0.5,
+    "normalizedY": 0.96875
+  },
+  "style": "pixel",
+  "characterHeight": 81,
+  "animations": {
+    "idle": {
+      "animation": "idle",
+      "facing": "right",
+      "row": 0,
+      "loop": true,
+      "fps": 8,
+      "frameDuration": 125,
+      "frames": [
+        {
+          "x": 2,
+          "y": 2,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 132,
+          "y": 2,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 262,
+          "y": 2,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 392,
+          "y": 2,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 522,
+          "y": 2,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 652,
+          "y": 2,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 782,
+          "y": 2,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 912,
+          "y": 2,
+          "w": 128,
+          "h": 128
+        }
+      ],
+      "strip": "animations/idle.png"
+    },
+    "walk": {
+      "animation": "walk",
+      "facing": "right",
+      "row": 1,
+      "loop": true,
+      "fps": 10,
+      "frameDuration": 100,
+      "frames": [
+        {
+          "x": 2,
+          "y": 132,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 132,
+          "y": 132,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 262,
+          "y": 132,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 392,
+          "y": 132,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 522,
+          "y": 132,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 652,
+          "y": 132,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 782,
+          "y": 132,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 912,
+          "y": 132,
+          "w": 128,
+          "h": 128
+        }
+      ],
+      "strip": "animations/walk.png"
+    },
+    "run": {
+      "animation": "run",
+      "facing": "right",
+      "row": 2,
+      "loop": true,
+      "fps": 14,
+      "frameDuration": 71,
+      "frames": [
+        {
+          "x": 2,
+          "y": 262,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 132,
+          "y": 262,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 262,
+          "y": 262,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 392,
+          "y": 262,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 522,
+          "y": 262,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 652,
+          "y": 262,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 782,
+          "y": 262,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 912,
+          "y": 262,
+          "w": 128,
+          "h": 128
+        }
+      ],
+      "strip": "animations/run.png"
+    },
+    "attack": {
+      "animation": "attack",
+      "facing": "right",
+      "row": 3,
+      "loop": false,
+      "fps": 14,
+      "frameDuration": 71,
+      "frames": [
+        {
+          "x": 2,
+          "y": 392,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 132,
+          "y": 392,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 262,
+          "y": 392,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 392,
+          "y": 392,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 522,
+          "y": 392,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 652,
+          "y": 392,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 782,
+          "y": 392,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 912,
+          "y": 392,
+          "w": 128,
+          "h": 128
+        }
+      ],
+      "strip": "animations/attack.png"
+    },
+    "crouch": {
+      "animation": "crouch",
+      "facing": "right",
+      "row": 4,
+      "loop": true,
+      "fps": 6,
+      "frameDuration": 167,
+      "frames": [
+        {
+          "x": 2,
+          "y": 522,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 132,
+          "y": 522,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 262,
+          "y": 522,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 392,
+          "y": 522,
+          "w": 128,
+          "h": 128
+        }
+      ],
+      "strip": "animations/crouch.png"
+    },
+    "wave": {
+      "animation": "wave",
+      "facing": "right",
+      "row": 5,
+      "loop": true,
+      "fps": 10,
+      "frameDuration": 100,
+      "frames": [
+        {
+          "x": 2,
+          "y": 652,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 132,
+          "y": 652,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 262,
+          "y": 652,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 392,
+          "y": 652,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 522,
+          "y": 652,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 652,
+          "y": 652,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 782,
+          "y": 652,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 912,
+          "y": 652,
+          "w": 128,
+          "h": 128
+        }
+      ],
+      "strip": "animations/wave.png"
+    },
+    "sit": {
+      "animation": "sit",
+      "facing": "right",
+      "row": 6,
+      "loop": true,
+      "fps": 4,
+      "frameDuration": 250,
+      "frames": [
+        {
+          "x": 2,
+          "y": 782,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 132,
+          "y": 782,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 262,
+          "y": 782,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 392,
+          "y": 782,
+          "w": 128,
+          "h": 128
+        }
+      ],
+      "strip": "animations/sit.png"
+    },
+    "stun": {
+      "animation": "stun",
+      "facing": "right",
+      "row": 7,
+      "loop": true,
+      "fps": 10,
+      "frameDuration": 100,
+      "frames": [
+        {
+          "x": 2,
+          "y": 912,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 132,
+          "y": 912,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 262,
+          "y": 912,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 392,
+          "y": 912,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 522,
+          "y": 912,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 652,
+          "y": 912,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 782,
+          "y": 912,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 912,
+          "y": 912,
+          "w": 128,
+          "h": 128
+        }
+      ],
+      "strip": "animations/stun.png"
+    },
+    "talk": {
+      "animation": "talk",
+      "facing": "right",
+      "row": 8,
+      "loop": true,
+      "fps": 8,
+      "frameDuration": 125,
+      "frames": [
+        {
+          "x": 2,
+          "y": 1042,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 132,
+          "y": 1042,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 262,
+          "y": 1042,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 392,
+          "y": 1042,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 522,
+          "y": 1042,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "x": 652,
+          "y": 1042,
+          "w": 128,
+          "h": 128
+        }
+      ],
+      "strip": "animations/talk.png"
+    }
+  },
+  "projectiles": [],
+  "character": {
+    "name": "COP",
+    "body": "broad",
+    "height": "normal",
+    "skin": "#e0ac7e",
+    "head": "square",
+    "eyes": "sharp",
+    "eyeColor": "#2a1f3d",
+    "mouth": "neutral",
+    "facialHair": "mustache",
+    "ears": "human",
+    "hair": "short",
+    "hairColor": "#5a3825",
+    "headwear": "cap",
+    "headwearColor": "#3b5bdb",
+    "top": "dress",
+    "topColor": "#3b5bdb",
+    "topAccent": "#f4d183",
+    "bottom": "greaves",
+    "bottomColor": "#343a40",
+    "shoes": "boots",
+    "shoesColor": "#495057",
+    "belt": "belt",
+    "cape": "cape",
+    "capeColor": "#c92a2a",
+    "mainHand": "hammer",
+    "offHand": "none",
+    "metalColor": "#ced4da",
+    "faceExtra": "eyepatch",
+    "gloves": "gauntlets",
+    "tail": "none",
+    "neckwear": "none",
+    "shoulders": "none",
+    "horns": "none",
+    "earrings": "none"
+  }
+}
