@@ -1,0 +1,259 @@
+[gd_scene format=3 uid="uid://c7poxgnjietfw"]
+
+[ext_resource type="Script" uid="uid://gqv8qfies6" path="res://character_selection.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://8cvgjuafjjm4" path="res://assets/caleb/animations/idle.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://doqbcwhcgehi1" path="res://assets/caleb/animations/run.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c0x8y1ixjeleh" path="res://assets/caleb/animations/walk.png" id="4"]
+[ext_resource type="SpriteFrames" uid="uid://wsrvqby0tbs4" path="res://assets/rob/rob.tres" id="5"]
+[ext_resource type="SpriteFrames" uid="uid://bj14jofmj581p" path="res://assets/bob/bob.tres" id="6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7sm6"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4ucg"]
+atlas = ExtResource("2")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uy0hu"]
+atlas = ExtResource("2")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qxbhi"]
+atlas = ExtResource("2")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f3wm6"]
+atlas = ExtResource("2")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gxmbl"]
+atlas = ExtResource("2")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_da6nx"]
+atlas = ExtResource("2")
+region = Rect2(768, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxc7i"]
+atlas = ExtResource("2")
+region = Rect2(896, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4qtuh"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdbld"]
+atlas = ExtResource("3")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dx8qf"]
+atlas = ExtResource("3")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7tuqh"]
+atlas = ExtResource("3")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qy7n1"]
+atlas = ExtResource("3")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rb4wg"]
+atlas = ExtResource("3")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h2c67"]
+atlas = ExtResource("3")
+region = Rect2(896, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43jir"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dxy80"]
+atlas = ExtResource("4")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j5u2x"]
+atlas = ExtResource("4")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nskdi"]
+atlas = ExtResource("4")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kptdg"]
+atlas = ExtResource("4")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmtg3"]
+atlas = ExtResource("4")
+region = Rect2(896, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yr170"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7sm6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x4ucg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uy0hu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qxbhi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f3wm6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gxmbl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_da6nx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wxc7i")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4qtuh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cdbld")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dx8qf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7tuqh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qy7n1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rb4wg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h2c67")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_43jir")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dxy80")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j5u2x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nskdi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kptdg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lmtg3")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="Character_selection" type="Control" unique_id=1058127020]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1387036872]
+layout_mode = 0
+offset_right = 1300.0
+offset_bottom = 736.0
+color = Color(0.16611299, 0.18715033, 0.46374917, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1623975168]
+layout_mode = 0
+offset_right = 1284.0
+offset_bottom = 723.0
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="Title" type="Label" parent="VBoxContainer" unique_id=1167081517]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "CHOOSE YOUR CHARACTER"
+horizontal_alignment = 1
+
+[node name="CharacterContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=4523950]
+layout_mode = 2
+theme_override_constants/separation = 100
+alignment = 1
+
+[node name="Bob" type="Button" parent="VBoxContainer/CharacterContainer" unique_id=2011768486]
+layout_mode = 2
+text = "BOB"
+
+[node name="Caleb" type="Button" parent="VBoxContainer/CharacterContainer" unique_id=1519620034]
+layout_mode = 2
+text = "CALEB"
+
+[node name="Rob" type="Button" parent="VBoxContainer/CharacterContainer" unique_id=1756571969]
+layout_mode = 2
+text = "ROB"
+
+[node name="Start_Heist" type="Button" parent="VBoxContainer" unique_id=1352708933]
+layout_mode = 2
+text = "START HEIST"
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1617387229]
+position = Vector2(638.00006, 330.50003)
+scale = Vector2(0.60937536, 0.67968726)
+sprite_frames = SubResource("SpriteFrames_yr170")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Sprite2D2" type="AnimatedSprite2D" parent="." unique_id=1485004818]
+position = Vector2(785.75, 319.75)
+scale = Vector2(0.7539065, 0.86328125)
+sprite_frames = ExtResource("5")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Sprite2D3" type="AnimatedSprite2D" parent="." unique_id=186297441]
+position = Vector2(487.25, 320.75)
+scale = Vector2(0.71484375, 0.894531)
+sprite_frames = ExtResource("6")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Label" type="Label" parent="." unique_id=219453720]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 5.0
+offset_right = 743.0
+offset_bottom = 247.0
+theme_override_font_sizes/font_size = 22
+text = "how to play:
+- use arrow keys to control the player
+- avoid the guard
+- collect money 
+- as you play and collect money chaos increases
+ and so does difficulty
+- once you collect as much you want enter the exit region to win"
+
+[connection signal="pressed" from="VBoxContainer/CharacterContainer/Bob" to="." method="on_bob_pressed"]
+[connection signal="pressed" from="VBoxContainer/CharacterContainer/Caleb" to="." method="on_caleb_pressed"]
+[connection signal="pressed" from="VBoxContainer/CharacterContainer/Rob" to="." method="on_rob_pressed"]
+[connection signal="pressed" from="VBoxContainer/Start_Heist" to="." method="_on_start_heist_pressed"]

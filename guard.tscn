@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://wjpmtn86tqge"]
+
+[ext_resource type="Script" uid="uid://7i1d235wioi3" path="res://guard.gd" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://b4u0myi8dbev8" path="res://assets/cop-sprites/guard.tres" id="2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bnn4h"]
+size = Vector2(34, 85)
+
+[node name="Guard" type="CharacterBody2D" unique_id=2135266434]
+script = ExtResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=394820604]
+sprite_frames = ExtResource("2")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1634753979]
+position = Vector2(1, 18.5)
+shape = SubResource("RectangleShape2D_bnn4h")
